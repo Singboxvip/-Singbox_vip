@@ -34,7 +34,8 @@
         "🇫🇮 VLESS 01 | 📢 @Singbox_vip",
         "🇫🇷 VLESS 02 | 📢 @Singbox_vip",
         "🇩🇪 SS 01 | 📢 @Singbox_vip",
-        "🇹🇷 SS 02 | 📢 @Singbox_vip"
+        "🇹🇷 SS 02 | 📢 @Singbox_vip",
+        "🇩🇪 VLESS 03 | 📢 @Singbox_vip"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -93,6 +94,26 @@
       "server_port": 2098,
       "method": "2022-blake3-aes-128-gcm",
       "password": "mls5lUiSLao3jBYeBk/VZg==:Xx4F+jr1gyjmVprLKn59IQ=="
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 VLESS 03 | 📢 @Singbox_vip",
+      "server": "qasw.persian2xl.ir",
+      "server_port": 442,
+      "uuid": "84afccab-deae-4b4b-8291-c1c039d313a7",
+      "encryption": "mlkem768x25519plus.native.0rtt.XjW7Hxreq_TWsW4QYEpGk43DUWS-BrtrgazJ9jVcS0A",
+      "tls": {
+        "enabled": true,
+        "server_name": "apex.pingshop-games.top",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/"
+      }
     },
     {
       "type": "direct",
