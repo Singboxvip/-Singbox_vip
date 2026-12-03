@@ -7,17 +7,17 @@
     "servers": [
       {
         "type": "udp",
-        "tag": "dns-google",
+        "tag": "dns-google | کانال تلگرام @Singbox_vip",
         "server": "1.1.1.1"
       }
     ],
-    "final": "dns-google",
+    "final": "dns-google | کانال تلگرام @Singbox_vip",
     "strategy": "ipv4_only"
   },
   "inbounds": [
     {
       "type": "tun",
-      "tag": "tun-in",
+      "tag": "tun-in | کانال تلگرام @Singbox_vip",
       "interface_name": "singbox-tun",
       "address": [
         "172.19.0.1/30"
@@ -29,12 +29,12 @@
   "outbounds": [
     {
       "type": "urltest",
-      "tag": "🌐 @Singbox_vip | کمترین پینگ",
+      "tag": "🌐 کمترین پینگ | 📢 کانال تلگرام @Singbox_vip",
       "outbounds": [
-        "🇫🇮 @Singbox_vip | VLESS 01",
-        "🇫🇷 @Singbox_vip | VLESS 02",
-        "🇩🇪 @Singbox_vip | SS 01",
-        "🇹🇷 @Singbox_vip | SS 02"
+        "🇫🇮 VLESS 01 | 📢 @Singbox_vip",
+        "🇫🇷 VLESS 02 | 📢 @Singbox_vip",
+        "🇩🇪 SS 01 | 📢 @Singbox_vip",
+        "🇹🇷 SS 02 | 📢 @Singbox_vip"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -44,7 +44,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 @Singbox_vip | VLESS 01",
+      "tag": "🇫🇮 VLESS 01 | 📢 @Singbox_vip",
       "server": "ser4.plasmoon.ir",
       "server_port": 2096,
       "uuid": "e300b8ae-0d04-4b66-baed-fc796e4d590d",
@@ -62,7 +62,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇷 @Singbox_vip | VLESS 02",
+      "tag": "🇫🇷 VLESS 02 | 📢 @Singbox_vip",
       "server": "ser1.sublinkplas.ir",
       "server_port": 2096,
       "uuid": "e300b8ae-0d04-4b66-baed-fc796e4d590d",
@@ -80,7 +80,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇩🇪 @Singbox_vip | SS 01",
+      "tag": "🇩🇪 SS 01 | 📢 @Singbox_vip",
       "server": "ser4.plasmoon.ir",
       "server_port": 2097,
       "method": "chacha20-ietf-poly1305",
@@ -88,7 +88,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇹🇷 @Singbox_vip | SS 02",
+      "tag": "🇹🇷 SS 02 | 📢 @Singbox_vip",
       "server": "ser1.sublinkplas.ir",
       "server_port": 2098,
       "method": "2022-blake3-aes-128-gcm",
@@ -96,7 +96,7 @@
     },
     {
       "type": "direct",
-      "tag": "direct"
+      "tag": "direct | 📢 @Singbox_vip"
     }
   ],
   "route": {
@@ -110,6 +110,6 @@
       }
     ],
     "auto_detect_interface": true,
-    "final": "🌐 @Singbox_vip | کمترین پینگ"
+    "final": "🌐 کمترین پینگ | 📢 کانال تلگرام @Singbox_vip"
   }
 }
