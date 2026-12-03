@@ -122,7 +122,6 @@
       "server": "104.253.79.187",
       "server_port": 8443,
       "uuid": "4a89af37-2e79-4d77-b840-105413b623e3",
-      "encryption": "mlkem768x25519plus.native.0rtt.paXIFWgD1WPRRadMriU6X6yiK7L0KIAHuOPopIVva14",
       "transport": {
         "type": "grpc"
       }
