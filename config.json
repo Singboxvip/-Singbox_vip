@@ -34,7 +34,11 @@
         "🇫🇮 @Singbox_vip | VLESS 01",
         "🇫🇷 @Singbox_vip | VLESS 02",
         "🇩🇪 @Singbox_vip | SS 01",
-        "🇹🇷 @Singbox_vip | SS 02"
+        "🇹🇷 @Singbox_vip | SS 02",
+        "🛜 @Singbox_vip | VLESS 03",
+        "🛜 @Singbox_vip | VMess 01",
+        "🛜 @Singbox_vip | SS 03",
+        "🛜 @Singbox_vip | VMess 02"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -95,6 +99,82 @@
       "password": "mls5lUiSLao3jBYeBk/VZg==:Xx4F+jr1gyjmVprLKn59IQ=="
     },
     {
+      "type": "vless",
+      "tag": "🛜 @Singbox_vip | VLESS 03",
+      "server": "chatgpt.com",
+      "server_port": 443,
+      "uuid": "55b3fd10-3658-40a2-8951-ec90932d1d30",
+      "tls": {
+        "enabled": true,
+        "server_name": "sinavm2.soft10.ir",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/SiNAVM-SiNAVM-SiNAVM-SiNAVM",
+        "headers": {
+          "Host": "sinavm2.soft10.ir"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🛜 @Singbox_vip | VMess 01",
+      "server": "172.67.156.121",
+      "server_port": 443,
+      "uuid": "e70a5b70-f63c-4450-af8b-94990cdf80c0",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "www.gptcloudai.com"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/truth",
+        "headers": {
+          "Host": "www.gptcloudai.com"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🛜 @Singbox_vip | SS 03",
+      "server": "20.164.210.249",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "WDpvByKIKrB30kNl"
+    },
+    {
+      "type": "vmess",
+      "tag": "🛜 @Singbox_vip | VMess 02",
+      "server": "169.197.142.22",
+      "server_port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "security": "auto",
+      "alter_id": 0
+    },
+    {
+      "type": "selector",
+      "tag": "🎛️ @Singbox_vip | انتخاب دستی",
+      "outbounds": [
+        "🌐 @Singbox_vip | کمترین پینگ",
+        "🇫🇮 @Singbox_vip | VLESS 01",
+        "🇫🇷 @Singbox_vip | VLESS 02",
+        "🇩🇪 @Singbox_vip | SS 01",
+        "🇹🇷 @Singbox_vip | SS 02",
+        "🛜 @Singbox_vip | VLESS 03",
+        "🛜 @Singbox_vip | VMess 01",
+        "🛜 @Singbox_vip | SS 03",
+        "🛜 @Singbox_vip | VMess 02"
+      ],
+      "default": "🌐 @Singbox_vip | کمترین پینگ"
+    },
+    {
       "type": "direct",
       "tag": "direct"
     }
@@ -110,6 +190,6 @@
       }
     ],
     "auto_detect_interface": true,
-    "final": "🌐 @Singbox_vip | کمترین پینگ"
+    "final": "🎛️ @Singbox_vip | انتخاب دستی"
   }
 }
