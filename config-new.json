@@ -1,0 +1,115 @@
+{
+  "log": {
+    "level": "info",
+    "timestamp": true
+  },
+  "dns": {
+    "servers": [
+      {
+        "type": "udp",
+        "tag": "dns-google",
+        "server": "1.1.1.1"
+      }
+    ],
+    "final": "dns-google",
+    "strategy": "ipv4_only"
+  },
+  "inbounds": [
+    {
+      "type": "tun",
+      "tag": "tun-in",
+      "interface_name": "singbox-tun",
+      "address": [
+        "172.19.0.1/30"
+      ],
+      "auto_route": true,
+      "strict_route": true
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "urltest",
+      "tag": "🌐 @Singbox_vip | کمترین پینگ",
+      "outbounds": [
+        "🇫🇮 @Singbox_vip | VLESS 01",
+        "🇫🇷 @Singbox_vip | VLESS 02",
+        "🇩🇪 @Singbox_vip | SS 01",
+        "🇹🇷 @Singbox_vip | SS 02"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "3m",
+      "tolerance": 0,
+      "idle_timeout": "30m",
+      "interrupt_exist_connections": true
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 @Singbox_vip | VLESS 01",
+      "server": "ser4.plasmoon.ir",
+      "server_port": 2096,
+      "uuid": "e300b8ae-0d04-4b66-baed-fc796e4d590d",
+      "tls": {
+        "enabled": true,
+        "server_name": "tun2.plasmoon.ir",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇷 @Singbox_vip | VLESS 02",
+      "server": "ser1.sublinkplas.ir",
+      "server_port": 2096,
+      "uuid": "e300b8ae-0d04-4b66-baed-fc796e4d590d",
+      "tls": {
+        "enabled": true,
+        "server_name": "tun2.plasmoon.ir",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 @Singbox_vip | SS 01",
+      "server": "ser4.plasmoon.ir",
+      "server_port": 2097,
+      "method": "chacha20-ietf-poly1305",
+      "password": "EDyl4C8Isdcxl_7LsYZgCyhz5jyZt_Bq"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇹🇷 @Singbox_vip | SS 02",
+      "server": "ser1.sublinkplas.ir",
+      "server_port": 2098,
+      "method": "2022-blake3-aes-128-gcm",
+      "password": "mls5lUiSLao3jBYeBk/VZg==:Xx4F+jr1gyjmVprLKn59IQ=="
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "action": "sniff"
+      },
+      {
+        "protocol": "dns",
+        "action": "hijack-dns"
+      }
+    ],
+    "auto_detect_interface": true,
+    "final": "🌐 @Singbox_vip | کمترین پینگ"
+  }
+}
