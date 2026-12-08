@@ -127,7 +127,17 @@
     },
     {
       "type": "direct",
-      "tag": "direct"
+      "tag": "📢 جهت آپدیت و اطلاع از تغییرات، عضو کانال تلگرام شوید: @Singbox_vip"
+    },
+    {
+      "type": "selector",
+      "tag": "🎛️ حالت‌ها | @Singbox_vip",
+      "outbounds": [
+        "🌐 @Singbox_vip",
+        "📢 جهت آپدیت و اطلاع از تغییرات، عضو کانال تلگرام شوید: @Singbox_vip"
+      ],
+      "default": "🌐 @Singbox_vip",
+      "interrupt_exist_connections": true
     }
   ],
   "route": {
@@ -141,6 +151,6 @@
       }
     ],
     "auto_detect_interface": true,
-    "final": "🌐 @Singbox_vip"
+    "final": "🎛️ حالت‌ها | @Singbox_vip"
   }
 }
