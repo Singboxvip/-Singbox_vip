@@ -29,7 +29,7 @@
   "outbounds": [
     {
       "type": "urltest",
-      "tag": "@Singbox_vip | کمترین پینگ",
+      "tag": "Singbox_vip@✨",
       "outbounds": [
         "@Singbox_vip | VLESS 01",
         "@Singbox_vip | SS 01",
@@ -141,6 +141,6 @@
       }
     ],
     "auto_detect_interface": true,
-    "final": "@Singbox_vip | کمترین پینگ"
+    "final": "Singbox_vip@✨"
   }
 }
