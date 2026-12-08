@@ -152,5 +152,10 @@
     ],
     "auto_detect_interface": true,
     "final": "🎛️ حالت‌ها | @Singbox_vip"
+  },
+  "experimental": {
+    "clash_api": {
+      "external_controller": "127.0.0.1:9090"
+    }
   }
 }
