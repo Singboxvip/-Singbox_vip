@@ -16,7 +16,7 @@
     "rules": [
       {
         "action": "route",
-        "clash_mode": "telegramch: لینک کانال تلگرام @Singbox_vip",
+        "clash_mode": "telegramch: عضو کانال تلگرام بشید @Singbox_vip",
         "server": "dns-google"
       }
     ]
@@ -148,7 +148,7 @@
       },
       {
         "action": "route",
-        "clash_mode": "telegramch: لینک کانال تلگرام @Singbox_vip",
+        "clash_mode": "telegramch: عضو کانال تلگرام بشید @Singbox_vip",
         "outbound": "@Singbox_vip | کمترین پینگ"
       }
     ],
