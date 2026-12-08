@@ -29,7 +29,7 @@
   "outbounds": [
     {
       "type": "urltest",
-      "tag": "🌐 @Singbox_vip",
+      "tag": "📢 کانال تلگرام @Singbox_vip | عضو کانال بشید",
       "outbounds": [
         "🇩🇪 @Singbox_vip | VLESS 01",
         "🇩🇪 @Singbox_vip | SS 01",
@@ -133,10 +133,10 @@
       "type": "selector",
       "tag": "🎛️ حالت‌ها | @Singbox_vip",
       "outbounds": [
-        "🌐 @Singbox_vip",
+        "📢 کانال تلگرام @Singbox_vip | عضو کانال بشید",
         "📢 کانال تلگرام @Singbox_vip"
       ],
-      "default": "🌐 @Singbox_vip",
+      "default": "📢 کانال تلگرام @Singbox_vip | عضو کانال بشید",
       "interrupt_exist_connections": true
     }
   ],
