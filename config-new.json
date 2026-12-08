@@ -12,7 +12,14 @@
       }
     ],
     "final": "dns-google",
-    "strategy": "ipv4_only"
+    "strategy": "ipv4_only",
+    "rules": [
+      {
+        "action": "route",
+        "clash_mode": "telegramch: @Singbox_vip",
+        "server": "dns-google"
+      }
+    ]
   },
   "inbounds": [
     {
@@ -116,6 +123,11 @@
       {
         "protocol": "dns",
         "action": "hijack-dns"
+      },
+      {
+        "action": "route",
+        "clash_mode": "telegramch: @Singbox_vip",
+        "outbound": "🆕 @Singbox_vip | گروه جدید"
       }
     ],
     "auto_detect_interface": true,
