@@ -29,12 +29,14 @@
   "outbounds": [
     {
       "type": "urltest",
-      "tag": "🌐 @Singbox_vip | کمترین پینگ",
+      "tag": "🌐 @Singbox_vip",
       "outbounds": [
-        "🇫🇮 @Singbox_vip | VLESS 01",
-        "🇫🇷 @Singbox_vip | VLESS 02",
+        "🇩🇪 @Singbox_vip | VLESS 01",
         "🇩🇪 @Singbox_vip | SS 01",
-        "🇹🇷 @Singbox_vip | SS 02"
+        "🇫🇮 @Singbox_vip | VLESS 02",
+        "🇫🇷 @Singbox_vip | VLESS 03",
+        "🇩🇪 @Singbox_vip | SS 02",
+        "🇹🇷 @Singbox_vip | SS 03"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -44,10 +46,39 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 @Singbox_vip | VLESS 01",
+      "tag": "🇩🇪 @Singbox_vip | VLESS 01",
+      "server": "grq1.sublinkplas.ir",
+      "server_port": 64361,
+      "uuid": "0344d3ce-59a8-4048-ad64-dbd4c0c611c0",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "play.google.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "BY0QfaqwH2Kv1WUU584R7NHcm4Z1Praq5YuYGrJ1BkM",
+          "short_id": "8101b9ba16eb77c7"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 @Singbox_vip | SS 01",
+      "server": "fnq1.sublinkplas.ir",
+      "server_port": 53731,
+      "method": "chacha20-ietf-poly1305",
+      "password": "W-9TkY3O-ZzLU5r2Pl4l9cOzB1-6c6Yk"
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 @Singbox_vip | VLESS 02",
       "server": "ser4.plasmoon.ir",
       "server_port": 2096,
-      "uuid": "e300b8ae-0d04-4b66-baed-fc796e4d590d",
+      "uuid": "0344d3ce-59a8-4048-ad64-dbd4c0c611c0",
       "tls": {
         "enabled": true,
         "server_name": "tun2.plasmoon.ir",
@@ -62,10 +93,10 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇷 @Singbox_vip | VLESS 02",
+      "tag": "🇫🇷 @Singbox_vip | VLESS 03",
       "server": "ser1.sublinkplas.ir",
       "server_port": 2096,
-      "uuid": "e300b8ae-0d04-4b66-baed-fc796e4d590d",
+      "uuid": "0344d3ce-59a8-4048-ad64-dbd4c0c611c0",
       "tls": {
         "enabled": true,
         "server_name": "tun2.plasmoon.ir",
@@ -80,19 +111,19 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇩🇪 @Singbox_vip | SS 01",
+      "tag": "🇩🇪 @Singbox_vip | SS 02",
       "server": "ser4.plasmoon.ir",
       "server_port": 2097,
       "method": "chacha20-ietf-poly1305",
-      "password": "EDyl4C8Isdcxl_7LsYZgCyhz5jyZt_Bq"
+      "password": "W-9TkY3O-ZzLU5r2Pl4l9cOzB1-6c6Yk"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇹🇷 @Singbox_vip | SS 02",
+      "tag": "🇹🇷 @Singbox_vip | SS 03",
       "server": "ser1.sublinkplas.ir",
       "server_port": 2098,
       "method": "2022-blake3-aes-128-gcm",
-      "password": "mls5lUiSLao3jBYeBk/VZg==:Xx4F+jr1gyjmVprLKn59IQ=="
+      "password": "mls5lUiSLao3jBYeBk/VZg==:MnK+wox50Q4+AHqF9InFAw=="
     },
     {
       "type": "direct",
@@ -110,6 +141,6 @@
       }
     ],
     "auto_detect_interface": true,
-    "final": "🌐 @Singbox_vip | کمترین پینگ"
+    "final": "🌐 @Singbox_vip"
   }
 }
