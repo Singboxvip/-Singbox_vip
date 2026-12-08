@@ -16,7 +16,7 @@
     "rules": [
       {
         "action": "route",
-        "clash_mode": "telegramch: کانال تلگرام ✨Singbox_vip@",
+        "clash_mode": "کانال تلگرام ✨Singbox_vip@",
         "server": "dns-google"
       }
     ]
@@ -144,7 +144,7 @@
       },
       {
         "action": "route",
-        "clash_mode": "telegramch: کانال تلگرام ✨Singbox_vip@",
+        "clash_mode": "کانال تلگرام ✨Singbox_vip@",
         "outbound": "Singbox_vip@✨"
       },
       {
