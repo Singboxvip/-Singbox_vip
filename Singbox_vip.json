@@ -13,13 +13,7 @@
     ],
     "final": "dns-google",
     "strategy": "ipv4_only",
-    "rules": [
-      {
-        "action": "route",
-        "clash_mode": "📢 کانال تلگرام @Singbox_vip",
-        "server": "dns-google"
-      }
-    ]
+    "rules": []
   },
   "inbounds": [
     {
@@ -40,7 +34,6 @@
       "outbounds": [
         "@Singbox_vip | VLESS 01",
         "@Singbox_vip | VLESS 02",
-        "@Singbox_vip | VLESS 03",
         "@Singbox_vip | VLESS 04"
       ],
       "url": "https://www.gstatic.com/generate_204",
@@ -54,7 +47,8 @@
       "tag": "@Singbox_vip | VLESS 01",
       "server": "ci.cloudof1.ir",
       "server_port": 2053,
-      "uuid": "eefcb5d5-ffd6-48b7-bd28-28351ff46d79"
+      "uuid": "eefcb5d5-ffd6-48b7-bd28-28351ff46d79",
+      "network": "tcp"
     },
     {
       "type": "vless",
@@ -78,15 +72,6 @@
     },
     {
       "type": "vless",
-      "tag": "@Singbox_vip | VLESS 03",
-      "server": "trx.koomeh.net",
-      "server_port": 80,
-      "uuid": "5cdb2d1d-f01b-46a3-8f53-524750fa704e",
-      "encryption": "mlkem768x25519plus.random.0rtt.qiGrrURHoZB7QO595cSzcSsjS0l9LroVHQ58TjnX2zI",
-      "network": "tcp"
-    },
-    {
-      "type": "vless",
       "tag": "@Singbox_vip | VLESS 04",
       "server": "153.52.140.172",
       "server_port": 443,
@@ -104,7 +89,8 @@
           "public_key": "qQDv9M_IoSTxqfDScWOuA-lALEpzPQ8spVw5TCcHq1Q",
           "short_id": "e1ff4edd459a5c9b"
         }
-      }
+      },
+      "network": "tcp"
     },
     {
       "type": "direct",
@@ -115,11 +101,6 @@
     "rules": [
       {
         "action": "sniff"
-      },
-      {
-        "action": "route",
-        "clash_mode": "📢 کانال تلگرام @Singbox_vip",
-        "outbound": "@Singbox_vip"
       },
       {
         "protocol": "dns",
