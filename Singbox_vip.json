@@ -95,6 +95,16 @@
     {
       "type": "direct",
       "tag": "direct"
+    },
+    {
+      "type": "selector",
+      "tag": "🎛️ حالت‌ها | 📢 کانال تلگرام @Singbox_vip",
+      "outbounds": [
+        "@Singbox_vip",
+        "direct"
+      ],
+      "default": "@Singbox_vip",
+      "interrupt_exist_connections": true
     }
   ],
   "route": {
@@ -108,6 +118,6 @@
       }
     ],
     "auto_detect_interface": true,
-    "final": "@Singbox_vip"
+    "final": "🎛️ حالت‌ها | 📢 کانال تلگرام @Singbox_vip"
   }
 }
