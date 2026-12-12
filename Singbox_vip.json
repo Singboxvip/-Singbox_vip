@@ -26,9 +26,7 @@
       "type": "tun",
       "tag": "tun-in",
       "interface_name": "singbox-tun",
-      "address": [
-        "172.19.0.1/30"
-      ],
+      "address": ["172.19.0.1/30"],
       "auto_route": true,
       "strict_route": true
     }
@@ -38,10 +36,10 @@
       "type": "urltest",
       "tag": "@Singbox_vip",
       "outbounds": [
-        "@Singbox_vip | 🇫🇮 Finland ×2.5",
-        "@Singbox_vip | 🇫🇷 France ×2.5",
-        "@Singbox_vip | 🇩🇪 Germany ×2.5",
-        "@Singbox_vip | 🇹🇷 Turkey ×2.5"
+        "@Singbox_vip | VLESS 01",
+        "@Singbox_vip | VLESS 02",
+        "@Singbox_vip | VLESS 03",
+        "@Singbox_vip | VLESS 04"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -51,55 +49,63 @@
     },
     {
       "type": "vless",
-      "tag": "@Singbox_vip | 🇫🇮 Finland ×2.5",
-      "server": "ser4.plasmoon.ir",
-      "server_port": 2096,
-      "uuid": "0344d3ce-59a8-4048-ad64-dbd4c0c611c0",
+      "tag": "@Singbox_vip | VLESS 01",
+      "server": "ci.cloudof1.ir",
+      "server_port": 2053,
+      "uuid": "eefcb5d5-ffd6-48b7-bd28-28351ff46d79"
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | VLESS 02",
+      "server": "deployraven.videostockmarket.org",
+      "server_port": 443,
+      "uuid": "9aaf9df9-fb14-4557-8ad3-5c9e7e02aa76",
       "tls": {
         "enabled": true,
-        "server_name": "tun2.plasmoon.ir",
+        "server_name": "deployraven.videostockmarket.org",
+        "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "alpn": [
-          "http/1.1"
-        ]
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/media/ws/"
       }
     },
     {
       "type": "vless",
-      "tag": "@Singbox_vip | 🇫🇷 France ×2.5",
-      "server": "ser1.sublinkplas.ir",
-      "server_port": 2096,
-      "uuid": "0344d3ce-59a8-4048-ad64-dbd4c0c611c0",
-      "tls": {
-        "enabled": true,
-        "server_name": "tun2.plasmoon.ir",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "alpn": [
-          "http/1.1"
-        ]
+      "tag": "@Singbox_vip | VLESS 03",
+      "server": "trx.koomeh.net",
+      "server_port": 80,
+      "uuid": "5cdb2d1d-f01b-46a3-8f53-524750fa704e",
+      "encryption": "mlkem768x25519plus.random.0rtt.qiGrrURHoZB7QO595cSzcSsjS0l9LroVHQ58TjnX2zI",
+      "transport": {
+        "type": "http",
+        "host": ["telewebion.com"]
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "@Singbox_vip | 🇩🇪 Germany ×2.5",
-      "server": "sd1.plasmoon.ir",
-      "server_port": 2097,
-      "method": "chacha20-ietf-poly1305",
-      "password": "W-9TkY3O-ZzLU5r2Pl4l9cOzB1-6c6Yk"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "@Singbox_vip | 🇹🇷 Turkey ×2.5",
-      "server": "ser1.sublinkplas.ir",
-      "server_port": 2098,
-      "method": "2022-blake3-aes-128-gcm",
-      "password": "mls5lUiSLao3jBYeBk/VZg==:MnK+wox50Q4+AHqF9InFAw=="
+      "type": "vless",
+      "tag": "@Singbox_vip | VLESS 04",
+      "server": "153.52.140.172",
+      "server_port": 443,
+      "uuid": "101e72a7-55a2-4751-85c4-64916a8274a9",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "pub-94.v2.verta-compute.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "qQDv9M_IoSTxqfDScWOuA-lALEpzPQ8spVw5TCcHq1Q",
+          "short_id": "e1ff4edd459a5c9b"
+        }
+      }
     },
     {
       "type": "direct",
