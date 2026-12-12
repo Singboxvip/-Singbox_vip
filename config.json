@@ -36,7 +36,11 @@
         "🇫🇮 @Singbox_vip | VLESS 02",
         "🇫🇷 @Singbox_vip | VLESS 03",
         "🇩🇪 @Singbox_vip | SS 02",
-        "🇹🇷 @Singbox_vip | SS 03"
+        "🇹🇷 @Singbox_vip | SS 03",
+        "🌐 @Singbox_vip | VLESS 04",
+        "🌐 @Singbox_vip | VLESS 05",
+        "🌐 @Singbox_vip | VLESS 06",
+        "🌐 @Singbox_vip | VLESS 07"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -124,6 +128,61 @@
       "server_port": 2098,
       "method": "2022-blake3-aes-128-gcm",
       "password": "mls5lUiSLao3jBYeBk/VZg==:MnK+wox50Q4+AHqF9InFAw=="
+    },
+    {
+      "type": "vless",
+      "tag": "🌐 @Singbox_vip | VLESS 04",
+      "server": "ci.cloudof1.ir",
+      "server_port": 2053,
+      "uuid": "eefcb5d5-ffd6-48b7-bd28-28351ff46d79"
+    },
+    {
+      "type": "vless",
+      "tag": "🌐 @Singbox_vip | VLESS 05",
+      "server": "deployraven.videostockmarket.org",
+      "server_port": 443,
+      "uuid": "9aaf9df9-fb14-4557-8ad3-5c9e7e02aa76",
+      "tls": {
+        "enabled": true,
+        "server_name": "deployraven.videostockmarket.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/media/ws/"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🌐 @Singbox_vip | VLESS 06",
+      "server": "trx.koomeh.net",
+      "server_port": 80,
+      "uuid": "5cdb2d1d-f01b-46a3-8f53-524750fa704e"
+    },
+    {
+      "type": "vless",
+      "tag": "🌐 @Singbox_vip | VLESS 07",
+      "server": "153.52.140.172",
+      "server_port": 443,
+      "uuid": "101e72a7-55a2-4751-85c4-64916a8274a9",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "pub-94.v2.verta-compute.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "qQDv9M_IoSTxqfDScWOuA-lALEpzPQ8spVw5TCcHq1Q",
+          "short_id": "e1ff4edd459a5c9b"
+        }
+      }
     },
     {
       "type": "direct",
