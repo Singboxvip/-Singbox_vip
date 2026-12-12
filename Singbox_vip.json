@@ -26,7 +26,9 @@
       "type": "tun",
       "tag": "tun-in",
       "interface_name": "singbox-tun",
-      "address": ["172.19.0.1/30"],
+      "address": [
+        "172.19.0.1/30"
+      ],
       "auto_route": true,
       "strict_route": true
     }
@@ -81,10 +83,7 @@
       "server_port": 80,
       "uuid": "5cdb2d1d-f01b-46a3-8f53-524750fa704e",
       "encryption": "mlkem768x25519plus.random.0rtt.qiGrrURHoZB7QO595cSzcSsjS0l9LroVHQ58TjnX2zI",
-      "transport": {
-        "type": "http",
-        "host": ["telewebion.com"]
-      }
+      "network": "tcp"
     },
     {
       "type": "vless",
