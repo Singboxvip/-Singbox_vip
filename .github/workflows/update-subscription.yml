@@ -1,6 +1,10 @@
 name: Update Sing-box subscription
 
 on:
+  push:
+    paths:
+      - 'scripts/update_subscription.py'
+      - '.github/workflows/update-subscription.yml'
   workflow_dispatch:
   schedule:
     - cron: "17 */6 * * *"
