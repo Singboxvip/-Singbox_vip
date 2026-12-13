@@ -39,7 +39,21 @@ jobs:
 
       - name: Validate sing-box configuration
         if: success()
-        run: go run github.com/sagernet/sing-box/cmd/sing-box@v1.12.0 check -c Singbox_vip.json
+        shell: bash
+        run: |
+          set +e
+          go run github.com/sagernet/sing-box/cmd/sing-box@v1.12.0 check -c Singbox_vip.json 2>&1 | tee validation.log
+          status=${PIPESTATUS[0]}
+          echo "VALIDATION_EXIT_CODE=$status" >> "$GITHUB_STEP_SUMMARY"
+          exit "$status"
+
+      - name: Upload validation log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sing-box-validation-log
+          path: validation.log
+          if-no-files-found: ignore
 
       - name: Commit updated configuration
         if: success()
