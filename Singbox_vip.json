@@ -39,7 +39,6 @@
         "@Singbox_vip | VLESS 06",
         "@Singbox_vip | SS 01",
         "@Singbox_vip | VMess 01",
-        "@Singbox_vip | VLESS 07",
         "@Singbox_vip | VLESS 08",
         "@Singbox_vip | VLESS 09",
         "@Singbox_vip | VLESS 10",
@@ -179,26 +178,6 @@
       "transport": {
         "type": "httpupgrade",
         "path": "/"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "@Singbox_vip | VLESS 07",
-      "server": "beta.altheora.ir",
-      "server_port": 42188,
-      "uuid": "9a3fd9aa-f257-4531-85be-54369aa10f41",
-      "tls": {
-        "enabled": true,
-        "server_name": "aparat.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "wFi-Pb4HQp1yClv7T0rl50lcywB5WBu9qU8YEUA7ZHI",
-          "short_id": "c28e2cf08428af00"
-        }
       }
     },
     {
