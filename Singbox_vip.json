@@ -41,7 +41,6 @@
         "@Singbox_vip | VMess 01",
         "@Singbox_vip | VLESS 08",
         "@Singbox_vip | VLESS 09",
-        "@Singbox_vip | VLESS 10",
         "@Singbox_vip | VMess 02",
         "@Singbox_vip | VMess 03",
         "@Singbox_vip | SS 02",
@@ -219,31 +218,6 @@
           "public_key": "xYXiowxhfgwNogSMqKj_TsGB8xJ7mMcXqJPkWnxhj2o",
           "short_id": "a66144f6e5932875"
         }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "@Singbox_vip | VLESS 10",
-      "server": "dankje-up.mycarservhpdd10.ir",
-      "server_port": 57589,
-      "uuid": "e82fb509-5254-438d-a724-cbc2c8e79adc",
-      "tls": {
-        "enabled": true,
-        "server_name": "translate.google.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "gBFztBOGR09-SyYVqBLB5ipwiX76taPdFPEfIKjK9jg",
-          "short_id": "993c3d2bb93b03db"
-        }
-      },
-      "transport": {
-        "type": "xhttp",
-        "path": "/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM",
-        "mode": "auto"
       }
     },
     {
