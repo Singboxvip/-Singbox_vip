@@ -29,8 +29,6 @@ jobs:
           python-version: "3.12"
 
       - name: Convert subscription to sing-box JSON
-        env:
-          SUBSCRIPTION_URL: \${{ secrets.SUBSCRIPTION_URL }}
         run: python scripts/update_subscription.py
 
       - name: Set up Go for sing-box validation
