@@ -34,7 +34,19 @@
       "outbounds": [
         "@Singbox_vip | VLESS 01",
         "@Singbox_vip | VLESS 02",
-        "@Singbox_vip | VLESS 04"
+        "@Singbox_vip | VLESS 04",
+        "@Singbox_vip | VLESS 05",
+        "@Singbox_vip | VLESS 06",
+        "@Singbox_vip | SS 01",
+        "@Singbox_vip | VMess 01",
+        "@Singbox_vip | VLESS 07",
+        "@Singbox_vip | VLESS 08",
+        "@Singbox_vip | VLESS 09",
+        "@Singbox_vip | VLESS 10",
+        "@Singbox_vip | VMess 02",
+        "@Singbox_vip | VMess 03",
+        "@Singbox_vip | SS 02",
+        "@Singbox_vip | SS 03"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -105,6 +117,214 @@
       ],
       "default": "@Singbox_vip",
       "interrupt_exist_connections": true
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | VLESS 05",
+      "server": "177.202.74.227",
+      "server_port": 443,
+      "uuid": "4bb44798-b7a3-4f82-92ad-8ac811dc7f7e",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "qwert.pashalloh.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "sQf2ZDIfDlHdWgcmnw6Xbc5jolvhfM1eTsrgpWXaG10",
+          "short_id": "da4d87fa"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | VLESS 06",
+      "server": "hostelers-vocatives.freevideochats.org",
+      "server_port": 443,
+      "uuid": "77081ba2-ddd4-44af-98f6-69ea4c73a544",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.worldoftanks.asia",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4",
+          "short_id": ""
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "@Singbox_vip | SS 01",
+      "server": "octpus.qavmuk.ir",
+      "server_port": 2095,
+      "method": "chacha20-ietf-poly1305",
+      "password": "t9iUWWA0aE3ySmIl0uWWbOAYdlZQZSNg"
+    },
+    {
+      "type": "vmess",
+      "tag": "@Singbox_vip | VMess 01",
+      "server": "104.105.80.64",
+      "server_port": 8082,
+      "uuid": "a04c3669-2855-1520-b327-d9c09b0c4784",
+      "security": "auto",
+      "alter_id": 0,
+      "transport": {
+        "type": "httpupgrade",
+        "path": "/"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | VLESS 07",
+      "server": "beta.altheora.ir",
+      "server_port": 42188,
+      "uuid": "9a3fd9aa-f257-4531-85be-54369aa10f41",
+      "encryption": "mlkem768x25519plus.native.0rtt.tYoZ5dtMVbfYxR8Tr7vgqmQb5Q340ZcDY5MWL6389Rk",
+      "tls": {
+        "enabled": true,
+        "server_name": "aparat.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "wFi-Pb4HQp1yClv7T0rl50lcywB5WBu9qU8YEUA7ZHI",
+          "short_id": "c28e2cf08428af00"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | VLESS 08",
+      "server": "login.arakphone.ir",
+      "server_port": 9742,
+      "uuid": "9a3fd9aa-f257-4531-85be-54369aa10f41",
+      "flow": "xtls-rprx-vision",
+      "encryption": "mlkem768x25519plus.native.0rtt.Y6LqIeUS_8JI6OVC-CMKFPC2bo_bUoiv97mXGQbLGiA",
+      "tls": {
+        "enabled": true,
+        "server_name": "aparat.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "9vk1BvnZqHWrUlnzhW1YaVMXc1XJDnLYxvcyokwOUWU",
+          "short_id": "525bcd72a73d3776"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | VLESS 09",
+      "server": "login.arakphone.ir",
+      "server_port": 13323,
+      "uuid": "9a3fd9aa-f257-4531-85be-54369aa10f41",
+      "encryption": "mlkem768x25519plus.native.0rtt.HA2Limh_x-YBQpCkBZyhz2-FjRnrTTokRpcP46QuxBc",
+      "tls": {
+        "enabled": true,
+        "server_name": "farsroid.ir",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "xYXiowxhfgwNogSMqKj_TsGB8xJ7mMcXqJPkWnxhj2o",
+          "short_id": "a66144f6e5932875"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | VLESS 10",
+      "server": "dankje-up.mycarservhpdd10.ir",
+      "server_port": 57589,
+      "uuid": "e82fb509-5254-438d-a724-cbc2c8e79adc",
+      "encryption": "mlkem768x25519plus.native.0rtt.kBgqWiIjAtPWX9lrvFIIh991kpuZYMfgzTP4PjWncy0",
+      "tls": {
+        "enabled": true,
+        "server_name": "translate.google.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "gBFztBOGR09-SyYVqBLB5ipwiX76taPdFPEfIKjK9jg",
+          "short_id": "993c3d2bb93b03db"
+        }
+      },
+      "transport": {
+        "type": "xhttp",
+        "path": "/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM",
+        "mode": "auto"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "@Singbox_vip | VMess 02",
+      "server": "104.21.3.99",
+      "server_port": 443,
+      "uuid": "80be2deb-3b27-4775-9bd1-7f2a2b9c261b",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/truth",
+        "headers": {
+          "Host": "www.windowsmsidownloads.com"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "@Singbox_vip | VMess 03",
+      "server": "172.67.153.127",
+      "server_port": 443,
+      "uuid": "80be2deb-3b27-4775-9bd1-7f2a2b9c261b",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "www.windowsmsidownloads.com"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/truth",
+        "headers": {
+          "Host": "www.windowsmsidownloads.com"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "@Singbox_vip | SS 02",
+      "server": "185.215.132.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "@Singbox_vip | SS 03",
+      "server": "185.215.132.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     }
   ],
   "route": {
