@@ -1,0 +1,53 @@
+name: Update Sing-box subscription
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 */6 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: singbox-subscription-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Convert subscription to sing-box JSON
+        env:
+          SUBSCRIPTION_URL: \${{ secrets.SUBSCRIPTION_URL }}
+        run: python scripts/update_subscription.py
+
+      - name: Set up Go for sing-box validation
+        if: success()
+        uses: actions/setup-go@v5
+        with:
+          go-version: "1.23"
+
+      - name: Validate sing-box configuration
+        if: success()
+        run: go run github.com/sagernet/sing-box/cmd/sing-box@v1.12.0 check -c Singbox_vip.json
+
+      - name: Commit updated configuration
+        if: success()
+        run: |
+          if git diff --quiet -- Singbox_vip.json; then
+            echo "No subscription changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Singbox_vip.json
+          git commit -m "Update Sing-box subscription"
+          git push
