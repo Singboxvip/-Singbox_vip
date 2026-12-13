@@ -29,79 +29,6 @@
   ],
   "outbounds": [
     {
-      "type": "urltest",
-      "tag": "@Singbox_vip",
-      "outbounds": [
-        "@Singbox_vip | VLESS 01",
-        "@Singbox_vip | VLESS 02",
-        "@Singbox_vip | VLESS 04",
-        "@Singbox_vip | VLESS 05",
-        "@Singbox_vip | VLESS 06",
-        "@Singbox_vip | SS 01",
-        "@Singbox_vip | VMess 01",
-        "@Singbox_vip | VLESS 08",
-        "@Singbox_vip | VLESS 09",
-        "@Singbox_vip | VMess 03",
-        "@Singbox_vip | SS 02",
-        "@Singbox_vip | SS 03"
-      ],
-      "url": "https://www.gstatic.com/generate_204",
-      "interval": "3m",
-      "tolerance": 0,
-      "idle_timeout": "30m",
-      "interrupt_exist_connections": true
-    },
-    {
-      "type": "vless",
-      "tag": "@Singbox_vip | VLESS 01",
-      "server": "ci.cloudof1.ir",
-      "server_port": 2053,
-      "uuid": "eefcb5d5-ffd6-48b7-bd28-28351ff46d79",
-      "network": "tcp"
-    },
-    {
-      "type": "vless",
-      "tag": "@Singbox_vip | VLESS 02",
-      "server": "deployraven.videostockmarket.org",
-      "server_port": 443,
-      "uuid": "9aaf9df9-fb14-4557-8ad3-5c9e7e02aa76",
-      "tls": {
-        "enabled": true,
-        "server_name": "deployraven.videostockmarket.org",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/media/ws/"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "@Singbox_vip | VLESS 04",
-      "server": "153.52.140.172",
-      "server_port": 443,
-      "uuid": "101e72a7-55a2-4751-85c4-64916a8274a9",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "pub-94.v2.verta-compute.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "qQDv9M_IoSTxqfDScWOuA-lALEpzPQ8spVw5TCcHq1Q",
-          "short_id": "e1ff4edd459a5c9b"
-        }
-      },
-      "network": "tcp"
-    },
-    {
       "type": "direct",
       "tag": "direct"
     },
@@ -109,151 +36,10 @@
       "type": "selector",
       "tag": "🎛️ حالت‌ها | 📢 کانال تلگرام @Singbox_vip",
       "outbounds": [
-        "@Singbox_vip",
         "direct"
       ],
-      "default": "@Singbox_vip",
+      "default": "direct",
       "interrupt_exist_connections": true
-    },
-    {
-      "type": "vless",
-      "tag": "@Singbox_vip | VLESS 05",
-      "server": "177.202.74.227",
-      "server_port": 443,
-      "uuid": "4bb44798-b7a3-4f82-92ad-8ac811dc7f7e",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "qwert.pashalloh.org",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "sQf2ZDIfDlHdWgcmnw6Xbc5jolvhfM1eTsrgpWXaG10",
-          "short_id": "da4d87fa"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "@Singbox_vip | VLESS 06",
-      "server": "hostelers-vocatives.freevideochats.org",
-      "server_port": 443,
-      "uuid": "77081ba2-ddd4-44af-98f6-69ea4c73a544",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.worldoftanks.asia",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4",
-          "short_id": ""
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "@Singbox_vip | SS 01",
-      "server": "octpus.qavmuk.ir",
-      "server_port": 2095,
-      "method": "chacha20-ietf-poly1305",
-      "password": "t9iUWWA0aE3ySmIl0uWWbOAYdlZQZSNg"
-    },
-    {
-      "type": "vmess",
-      "tag": "@Singbox_vip | VMess 01",
-      "server": "104.105.80.64",
-      "server_port": 8082,
-      "uuid": "a04c3669-2855-1520-b327-d9c09b0c4784",
-      "security": "auto",
-      "alter_id": 0,
-      "transport": {
-        "type": "httpupgrade",
-        "path": "/"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "@Singbox_vip | VLESS 08",
-      "server": "login.arakphone.ir",
-      "server_port": 9742,
-      "uuid": "9a3fd9aa-f257-4531-85be-54369aa10f41",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "aparat.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "9vk1BvnZqHWrUlnzhW1YaVMXc1XJDnLYxvcyokwOUWU",
-          "short_id": "525bcd72a73d3776"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "@Singbox_vip | VLESS 09",
-      "server": "login.arakphone.ir",
-      "server_port": 13323,
-      "uuid": "9a3fd9aa-f257-4531-85be-54369aa10f41",
-      "tls": {
-        "enabled": true,
-        "server_name": "farsroid.ir",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "xYXiowxhfgwNogSMqKj_TsGB8xJ7mMcXqJPkWnxhj2o",
-          "short_id": "a66144f6e5932875"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "@Singbox_vip | VMess 03",
-      "server": "172.67.153.127",
-      "server_port": 443,
-      "uuid": "80be2deb-3b27-4775-9bd1-7f2a2b9c261b",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "www.windowsmsidownloads.com"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/truth",
-        "headers": {
-          "Host": "www.windowsmsidownloads.com"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "@Singbox_vip | SS 02",
-      "server": "185.215.132.18",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "@Singbox_vip | SS 03",
-      "server": "185.215.132.18",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     }
   ],
   "route": {
@@ -264,7 +50,7 @@
       {
         "action": "route",
         "clash_mode": "📢 کانال تلگرام @Singbox_vip",
-        "outbound": "@Singbox_vip"
+        "outbound": "direct"
       },
       {
         "protocol": "dns",
