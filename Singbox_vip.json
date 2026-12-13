@@ -32,18 +32,18 @@
       "type": "urltest",
       "tag": "@Singbox_vip",
       "outbounds": [
-        "@Singbox_vip | US 01 - Reality TCP",
-        "@Singbox_vip | US 03 - WS",
-        "@Singbox_vip | US 04 - WS",
-        "@Singbox_vip | US 05 - WS",
-        "@Singbox_vip | US 06 - WS",
-        "@Singbox_vip | US 07 - WS",
-        "@Singbox_vip | DE 01 - WS",
-        "@Singbox_vip | DE 02 - WS",
-        "@Singbox_vip | DE 03 - WS",
-        "@Singbox_vip | DE 04 - WS",
-        "@Singbox_vip | DE 05 - WS",
-        "@Singbox_vip | DE 06 - Reality TCP"
+        "@Singbox_vip | ⛄︎ 39728_iliyakh01_4764",
+        "@Singbox_vip | 📊100.0 GB - ⏳30",
+        "@Singbox_vip | قبل از اتصال، کانفیگ را آپدیت کنید.✔︎",
+        "@Singbox_vip | 🇩🇪 𝓹𝓵𝓪𝓼 ♡",
+        "@Singbox_vip | 🇩🇪 𝓹𝓵𝓪𝓼 ♡ (2)",
+        "@Singbox_vip | 🇩🇪 𝓹𝓵𝓪𝓼 ♣",
+        "@Singbox_vip | 🇫🇷 𝓹𝓵𝓪𝓼 ♡",
+        "@Singbox_vip | 🇫🇷 𝓹𝓵𝓪𝓼 ♢",
+        "@Singbox_vip | 🇳🇱 𝓹𝓵𝓪𝓼 ♡",
+        "@Singbox_vip | 🇸🇪 𝓹𝓵𝓪𝓼 ♡",
+        "@Singbox_vip | 🇸🇪 𝓹𝓵𝓪𝓼 ♡ (2)",
+        "@Singbox_vip | 🇫🇮 𝓹𝓵𝓪𝓼 ♣"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -67,293 +67,195 @@
     },
     {
       "type": "vless",
-      "tag": "@Singbox_vip | US 01 - Reality TCP",
-      "server": "shafterckbar.ticklitickli.ir",
-      "server_port": 8443,
-      "uuid": "c8d3476d-62ef-4f8b-b5b3-054a94db1350",
+      "tag": "@Singbox_vip | ⛄︎ 39728_iliyakh01_4764",
+      "server": "30days",
+      "server_port": 9999,
+      "uuid": "235ec45d-26e8-4375-b4fc-21d09038b3fc"
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | 📊100.0 GB - ⏳30",
+      "server": "1405-10-22",
+      "server_port": 9999,
+      "uuid": "235ec45d-26e8-4375-b4fc-21d09038b3fc"
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | قبل از اتصال، کانفیگ را آپدیت کنید.✔︎",
+      "server": "0.0.0.0",
+      "server_port": 9999,
+      "uuid": "235ec45d-26e8-4375-b4fc-21d09038b3fc"
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | 🇩🇪 𝓹𝓵𝓪𝓼 ♡",
+      "server": "grq1.sublinkplas.ir",
+      "server_port": 40806,
+      "uuid": "235ec45d-26e8-4375-b4fc-21d09038b3fc",
       "tls": {
         "enabled": true,
-        "server_name": "play.googleapis.com",
+        "server_name": "blackprotocols.space",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "bY69NX0HfC6l2JMJKirUG3onRg2L17iwBEOGbSPa2w8",
-          "short_id": "7194d8830c2bd7"
+          "public_key": "2ziOpjr6zc1WQ3ERdrpKHd2VQDjp6nGF8rIa-p3s5wY",
+          "short_id": "1bd99700d2148084"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "@Singbox_vip | US 03 - WS",
-      "server": "shafterckbar.ticklitickli.ir",
-      "server_port": 2087,
-      "uuid": "c8d3476d-62ef-4f8b-b5b3-054a94db1350",
+      "tag": "@Singbox_vip | 🇩🇪 𝓹𝓵𝓪𝓼 ♡ (2)",
+      "server": "grq2.sublinkplas.ir",
+      "server_port": 64361,
+      "uuid": "235ec45d-26e8-4375-b4fc-21d09038b3fc",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "shafterckbar.ticklitickli.ir",
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "shafterckbar.ticklitickli.ir"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "@Singbox_vip | US 04 - WS",
-      "server": "chatgpt.com",
-      "server_port": 2087,
-      "uuid": "c8d3476d-62ef-4f8b-b5b3-054a94db1350",
-      "tls": {
-        "enabled": true,
-        "server_name": "shafterckbar.ticklitickli.ir",
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "shafterckbar.ticklitickli.ir"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "@Singbox_vip | US 05 - WS",
-      "server": "keris.ronaldosu1.tickyou.ir",
-      "server_port": 2087,
-      "uuid": "c8d3476d-62ef-4f8b-b5b3-054a94db1350",
-      "tls": {
-        "enabled": true,
-        "server_name": "shafterckbar.ticklitickli.ir",
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "shafterckbar.ticklitickli.ir"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "@Singbox_vip | US 06 - WS",
-      "server": "keris.ronaldosu2.tickyou.ir",
-      "server_port": 2087,
-      "uuid": "c8d3476d-62ef-4f8b-b5b3-054a94db1350",
-      "tls": {
-        "enabled": true,
-        "server_name": "shafterckbar.ticklitickli.ir",
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "shafterckbar.ticklitickli.ir"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "@Singbox_vip | US 07 - WS",
-      "server": "keris.ronaldosu3.tickyou.ir",
-      "server_port": 2087,
-      "uuid": "c8d3476d-62ef-4f8b-b5b3-054a94db1350",
-      "tls": {
-        "enabled": true,
-        "server_name": "shafterckbar.ticklitickli.ir",
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "shafterckbar.ticklitickli.ir"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "@Singbox_vip | DE 01 - WS",
-      "server": "chatgpt.com",
-      "server_port": 2087,
-      "uuid": "c8d3476d-62ef-4f8b-b5b3-054a94db1350",
-      "tls": {
-        "enabled": true,
-        "server_name": "hajsmasew.ticklitickli.ir",
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "hajsmasew.ticklitickli.ir"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "@Singbox_vip | DE 02 - WS",
-      "server": "hajsmasew.ticklitickli.ir",
-      "server_port": 2087,
-      "uuid": "c8d3476d-62ef-4f8b-b5b3-054a94db1350",
-      "tls": {
-        "enabled": true,
-        "server_name": "hajsmasew.ticklitickli.ir",
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "hajsmasew.ticklitickli.ir"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "@Singbox_vip | DE 03 - WS",
-      "server": "keris.ronaldosu1.tickyou.ir",
-      "server_port": 2087,
-      "uuid": "c8d3476d-62ef-4f8b-b5b3-054a94db1350",
-      "tls": {
-        "enabled": true,
-        "server_name": "hajsmasew.ticklitickli.ir",
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "hajsmasew.ticklitickli.ir"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "@Singbox_vip | DE 04 - WS",
-      "server": "keris.ronaldosu2.tickyou.ir",
-      "server_port": 2087,
-      "uuid": "c8d3476d-62ef-4f8b-b5b3-054a94db1350",
-      "tls": {
-        "enabled": true,
-        "server_name": "hajsmasew.ticklitickli.ir",
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "hajsmasew.ticklitickli.ir"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "@Singbox_vip | DE 05 - WS",
-      "server": "keris.ronaldosu3.tickyou.ir",
-      "server_port": 2087,
-      "uuid": "c8d3476d-62ef-4f8b-b5b3-054a94db1350",
-      "tls": {
-        "enabled": true,
-        "server_name": "hajsmasew.ticklitickli.ir",
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "hajsmasew.ticklitickli.ir"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "@Singbox_vip | DE 06 - Reality TCP",
-      "server": "hajsmasew.ticklitickli.ir",
-      "server_port": 8443,
-      "uuid": "c8d3476d-62ef-4f8b-b5b3-054a94db1350",
-      "tls": {
-        "enabled": true,
-        "server_name": "play.googleapis.com",
+        "server_name": "play.google.com",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "nJMcS_HZSZRs8itcJtuOyYOBz47ZZOWJj1XFGiJSVkY",
-          "short_id": "3f7229"
+          "public_key": "BY0QfaqwH2Kv1WUU584R7NHcm4Z1Praq5YuYGrJ1BkM",
+          "short_id": "3e5cba1bd6eb6221"
         }
       }
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | 🇩🇪 𝓹𝓵𝓪𝓼 ♣",
+      "server": "grq3.sublinkplas.ir",
+      "server_port": 12190,
+      "uuid": "235ec45d-26e8-4375-b4fc-21d09038b3fc",
+      "tls": {
+        "enabled": true,
+        "server_name": "delivery.mp.microsoft.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "33hVTwP-1rQYG0F92oXJ-o1zPo4Cc8n2Uml_i9tv6XM",
+          "short_id": "aa74a7a98e86f2ed"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | 🇫🇷 𝓹𝓵𝓪𝓼 ♡",
+      "server": "frq1.sublinkplas.ir",
+      "server_port": 12190,
+      "uuid": "235ec45d-26e8-4375-b4fc-21d09038b3fc",
+      "tls": {
+        "enabled": true,
+        "server_name": "delivery.mp.microsoft.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "33hVTwP-1rQYG0F92oXJ-o1zPo4Cc8n2Uml_i9tv6XM",
+          "short_id": "8101b9ba16eb77c7"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | 🇫🇷 𝓹𝓵𝓪𝓼 ♢",
+      "server": "frq2.sublinkplas.ir",
+      "server_port": 64361,
+      "uuid": "235ec45d-26e8-4375-b4fc-21d09038b3fc",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "play.google.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "BY0QfaqwH2Kv1WUU584R7NHcm4Z1Praq5YuYGrJ1BkM",
+          "short_id": "3e5cba1bd6eb6221"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | 🇳🇱 𝓹𝓵𝓪𝓼 ♡",
+      "server": "nlq1.sublinkplas.ir",
+      "server_port": 12190,
+      "uuid": "235ec45d-26e8-4375-b4fc-21d09038b3fc",
+      "tls": {
+        "enabled": true,
+        "server_name": "delivery.mp.microsoft.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "33hVTwP-1rQYG0F92oXJ-o1zPo4Cc8n2Uml_i9tv6XM",
+          "short_id": "3e5cba1bd6eb6221"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | 🇸🇪 𝓹𝓵𝓪𝓼 ♡",
+      "server": "seq2.sublinkplas.ir",
+      "server_port": 64361,
+      "uuid": "235ec45d-26e8-4375-b4fc-21d09038b3fc",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "play.google.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "BY0QfaqwH2Kv1WUU584R7NHcm4Z1Praq5YuYGrJ1BkM",
+          "short_id": "aa74a7a98e86f2ed"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | 🇸🇪 𝓹𝓵𝓪𝓼 ♡ (2)",
+      "server": "seq1.sublinkplas.ir",
+      "server_port": 12190,
+      "uuid": "235ec45d-26e8-4375-b4fc-21d09038b3fc",
+      "tls": {
+        "enabled": true,
+        "server_name": "delivery.mp.microsoft.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "33hVTwP-1rQYG0F92oXJ-o1zPo4Cc8n2Uml_i9tv6XM",
+          "short_id": "8101b9ba16eb77c7"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "@Singbox_vip | 🇫🇮 𝓹𝓵𝓪𝓼 ♣",
+      "server": "fnq1.sublinkplas.ir",
+      "server_port": 53731,
+      "method": "chacha20-ietf-poly1305",
+      "password": "Os5rQyjfC72fHj4BZpAm8f_rdIdI_OGq"
     }
   ],
   "route": {
