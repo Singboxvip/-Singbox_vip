@@ -187,7 +187,6 @@
       "server": "beta.altheora.ir",
       "server_port": 42188,
       "uuid": "9a3fd9aa-f257-4531-85be-54369aa10f41",
-      "encryption": "mlkem768x25519plus.native.0rtt.tYoZ5dtMVbfYxR8Tr7vgqmQb5Q340ZcDY5MWL6389Rk",
       "tls": {
         "enabled": true,
         "server_name": "aparat.com",
@@ -209,7 +208,6 @@
       "server_port": 9742,
       "uuid": "9a3fd9aa-f257-4531-85be-54369aa10f41",
       "flow": "xtls-rprx-vision",
-      "encryption": "mlkem768x25519plus.native.0rtt.Y6LqIeUS_8JI6OVC-CMKFPC2bo_bUoiv97mXGQbLGiA",
       "tls": {
         "enabled": true,
         "server_name": "aparat.com",
@@ -230,7 +228,6 @@
       "server": "login.arakphone.ir",
       "server_port": 13323,
       "uuid": "9a3fd9aa-f257-4531-85be-54369aa10f41",
-      "encryption": "mlkem768x25519plus.native.0rtt.HA2Limh_x-YBQpCkBZyhz2-FjRnrTTokRpcP46QuxBc",
       "tls": {
         "enabled": true,
         "server_name": "farsroid.ir",
@@ -251,7 +248,6 @@
       "server": "dankje-up.mycarservhpdd10.ir",
       "server_port": 57589,
       "uuid": "e82fb509-5254-438d-a724-cbc2c8e79adc",
-      "encryption": "mlkem768x25519plus.native.0rtt.kBgqWiIjAtPWX9lrvFIIh991kpuZYMfgzTP4PjWncy0",
       "tls": {
         "enabled": true,
         "server_name": "translate.google.com",
