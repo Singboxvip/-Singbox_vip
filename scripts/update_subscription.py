@@ -230,9 +230,9 @@ def convert(lines):
     return outbounds, skipped
 
 def main():
-    sub_url = os.environ.get("SUBSCRIPTION_URL", "").strip()
-    if not sub_url:
-        raise RuntimeError("SUBSCRIPTION_URL secret is missing")
+    # Public subscription URL (user explicitly requested public storage).
+    # Environment secret, when configured, takes precedence over this fallback.
+    sub_url = os.environ.get("SUBSCRIPTION_URL", "").strip() or "https://subs.faraphoto.ir/lG129y4XYAK0wA/djMsMzczNTUsMTc5NzE3MDYwMA.DmHwRk26pFVczOSjirEi5d-hI2p1MHmUMvxbul2l8xM"
     req = urllib.request.Request(sub_url, headers={"User-Agent": "sing-box-subscription-updater/1.0"})
     with urllib.request.urlopen(req, timeout=45) as response:
         raw = response.read(5 * 1024 * 1024 + 1)
