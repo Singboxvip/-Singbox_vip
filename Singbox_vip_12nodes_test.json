@@ -1,0 +1,198 @@
+{
+  "log": {
+    "level": "info",
+    "timestamp": true
+  },
+  "dns": {
+    "servers": [
+      {
+        "type": "udp",
+        "tag": "dns-google",
+        "server": "1.1.1.1"
+      }
+    ],
+    "final": "dns-google",
+    "strategy": "ipv4_only",
+    "rules": []
+  },
+  "inbounds": [
+    {
+      "type": "tun",
+      "tag": "tun-in",
+      "interface_name": "singbox-tun",
+      "address": [
+        "172.19.0.1/30"
+      ],
+      "auto_route": true,
+      "strict_route": true
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "🎛️ انتخاب سرور | @Singbox_vip",
+      "outbounds": [
+        "@Singbox_vip | کمترین پینگ",
+        "SS-Test-TR",
+        "@Singbox_vip | 6513227532_3511 | 31 Days",
+        "@Singbox_vip | 🇩🇪 Germany",
+        "@Singbox_vip | 🇺🇸 America",
+        "@Singbox_vip | 🇳🇱 Netherlands",
+        "@Singbox_vip | 🇫🇷 France",
+        "@Singbox_vip | 🇬🇧 Britain",
+        "@Singbox_vip | 🇫🇮 Finland",
+        "@Singbox_vip | 🇵🇱 Poland",
+        "@Singbox_vip | 🇨🇿 Czech",
+        "@Singbox_vip | 🇮🇹 Italy",
+        "@Singbox_vip | 🇪🇸 Spain",
+        "@Singbox_vip | 🇹🇷 Turkey",
+        "direct"
+      ],
+      "default": "@Singbox_vip | کمترین پینگ"
+    },
+    {
+      "type": "urltest",
+      "tag": "@Singbox_vip | کمترین پینگ",
+      "outbounds": [
+        "SS-Test-TR",
+        "@Singbox_vip | 6513227532_3511 | 31 Days",
+        "@Singbox_vip | 🇩🇪 Germany",
+        "@Singbox_vip | 🇺🇸 America",
+        "@Singbox_vip | 🇳🇱 Netherlands",
+        "@Singbox_vip | 🇫🇷 France",
+        "@Singbox_vip | 🇬🇧 Britain",
+        "@Singbox_vip | 🇫🇮 Finland",
+        "@Singbox_vip | 🇵🇱 Poland",
+        "@Singbox_vip | 🇨🇿 Czech",
+        "@Singbox_vip | 🇮🇹 Italy",
+        "@Singbox_vip | 🇪🇸 Spain",
+        "@Singbox_vip | 🇹🇷 Turkey"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "3m",
+      "tolerance": 50,
+      "idle_timeout": "30m"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "SS-Test-TR",
+      "server": "ser1.sublinkplas.ir",
+      "server_port": 2098,
+      "method": "2022-blake3-aes-128-gcm",
+      "password": "mls5lUiSLao3jBYeBk/VZg==:MOWWTvnAvB3pvQftZh8PeQ=="
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | 6513227532_3511 | 31 Days",
+      "server": "5bc6f8fd110e20f7.5c6.ir",
+      "server_port": 8103,
+      "uuid": "11e7be3d-4d69-4bbd-9324-00284ee7d6ec",
+      "network": "tcp"
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | 🇩🇪 Germany",
+      "server": "b44888903aa07f2a.5c6.ir",
+      "server_port": 8103,
+      "uuid": "11e7be3d-4d69-4bbd-9324-00284ee7d6ec",
+      "network": "tcp"
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | 🇺🇸 America",
+      "server": "7b96ecc0e1be594e.3b6.ir",
+      "server_port": 8143,
+      "uuid": "11e7be3d-4d69-4bbd-9324-00284ee7d6ec",
+      "network": "tcp"
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | 🇳🇱 Netherlands",
+      "server": "55fd5cfcec2f9328.5k6.ir",
+      "server_port": 8113,
+      "uuid": "11e7be3d-4d69-4bbd-9324-00284ee7d6ec",
+      "network": "tcp"
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | 🇫🇷 France",
+      "server": "434c5f87d85d3167.1f6.ir",
+      "server_port": 8193,
+      "uuid": "11e7be3d-4d69-4bbd-9324-00284ee7d6ec",
+      "network": "tcp"
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | 🇬🇧 Britain",
+      "server": "2a97d849a4625b31.5l6.ir",
+      "server_port": 8123,
+      "uuid": "11e7be3d-4d69-4bbd-9324-00284ee7d6ec",
+      "network": "tcp"
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | 🇫🇮 Finland",
+      "server": "7382105c4ee73732.5z6.ir",
+      "server_port": 8133,
+      "uuid": "11e7be3d-4d69-4bbd-9324-00284ee7d6ec",
+      "network": "tcp"
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | 🇵🇱 Poland",
+      "server": "1639ba924a7c8094.4d6.ir",
+      "server_port": 8153,
+      "uuid": "11e7be3d-4d69-4bbd-9324-00284ee7d6ec",
+      "network": "tcp"
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | 🇨🇿 Czech",
+      "server": "f0f76954a85bc20e.7c6.ir",
+      "server_port": 8163,
+      "uuid": "11e7be3d-4d69-4bbd-9324-00284ee7d6ec",
+      "network": "tcp"
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | 🇮🇹 Italy",
+      "server": "fbebae72e196a2bf.1w6.ir",
+      "server_port": 8173,
+      "uuid": "11e7be3d-4d69-4bbd-9324-00284ee7d6ec",
+      "network": "tcp"
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | 🇪🇸 Spain",
+      "server": "3d5566b68e5dc950.7j6.ir",
+      "server_port": 8183,
+      "uuid": "11e7be3d-4d69-4bbd-9324-00284ee7d6ec",
+      "network": "tcp"
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | 🇹🇷 Turkey",
+      "server": "a15e58340a1a0ab9.3f6.ir",
+      "server_port": 8173,
+      "uuid": "11e7be3d-4d69-4bbd-9324-00284ee7d6ec",
+      "network": "tcp"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "action": "sniff"
+      },
+      {
+        "protocol": "dns",
+        "action": "hijack-dns"
+      }
+    ],
+    "auto_detect_interface": true,
+    "final": "🎛️ انتخاب سرور | @Singbox_vip"
+  }
+}
