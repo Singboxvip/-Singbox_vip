@@ -1,0 +1,202 @@
+{
+  "log": {
+    "level": "info",
+    "timestamp": true
+  },
+  "dns": {
+    "servers": [
+      {
+        "type": "udp",
+        "tag": "dns-google",
+        "server": "1.1.1.1"
+      }
+    ],
+    "final": "dns-google",
+    "strategy": "ipv4_only",
+    "rules": []
+  },
+  "inbounds": [
+    {
+      "type": "tun",
+      "tag": "tun-in",
+      "interface_name": "singbox-tun",
+      "address": [
+        "172.19.0.1/30"
+      ],
+      "auto_route": true,
+      "strict_route": true
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "🎛️ حالت‌ها | 📢 کانال تلگرام @Singbox_vip",
+      "outbounds": [
+        "@Singbox_vip | کمترین پینگ",
+        "@Singbox_vip | 6513227532_3511 | 31 Days",
+        "@Singbox_vip | 🇩🇪 Germany",
+        "@Singbox_vip | 🇺🇸 America",
+        "@Singbox_vip | 🇳🇱 Netherlands",
+        "@Singbox_vip | 🇫🇷 France",
+        "@Singbox_vip | 🇬🇧 Britain",
+        "@Singbox_vip | 🇫🇮 Finland",
+        "@Singbox_vip | 🇵🇱 Poland",
+        "@Singbox_vip | 🇨🇿 Czech",
+        "@Singbox_vip | 🇮🇹 Italy",
+        "@Singbox_vip | 🇪🇸 Spain",
+        "@Singbox_vip | 🇹🇷 Turkey",
+        "direct"
+      ],
+      "default": "@Singbox_vip | کمترین پینگ",
+      "interrupt_exist_connections": true
+    },
+    {
+      "type": "urltest",
+      "tag": "@Singbox_vip | کمترین پینگ",
+      "outbounds": [
+        "@Singbox_vip | 6513227532_3511 | 31 Days",
+        "@Singbox_vip | 🇩🇪 Germany",
+        "@Singbox_vip | 🇺🇸 America",
+        "@Singbox_vip | 🇳🇱 Netherlands",
+        "@Singbox_vip | 🇫🇷 France",
+        "@Singbox_vip | 🇬🇧 Britain",
+        "@Singbox_vip | 🇫🇮 Finland",
+        "@Singbox_vip | 🇵🇱 Poland",
+        "@Singbox_vip | 🇨🇿 Czech",
+        "@Singbox_vip | 🇮🇹 Italy",
+        "@Singbox_vip | 🇪🇸 Spain",
+        "@Singbox_vip | 🇹🇷 Turkey"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "3m",
+      "tolerance": 50,
+      "idle_timeout": "30m",
+      "interrupt_exist_connections": true
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | 6513227532_3511 | 31 Days",
+      "server": "5bc6f8fd110e20f7.5c6.ir",
+      "server_port": 8103,
+      "uuid": "11e7be3d-4d69-4bbd-9324-00284ee7d6ec",
+      "encryption": "mlkem768x25519plus.native.0rtt.NGe5AU-lIAu2Tdh2Qu35429j820woztU17x1OdjjATU",
+      "network": "tcp"
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | 🇩🇪 Germany",
+      "server": "b44888903aa07f2a.5c6.ir",
+      "server_port": 8103,
+      "uuid": "11e7be3d-4d69-4bbd-9324-00284ee7d6ec",
+      "encryption": "mlkem768x25519plus.native.0rtt.NGe5AU-lIAu2Tdh2Qu35429j820woztU17x1OdjjATU",
+      "network": "tcp"
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | 🇺🇸 America",
+      "server": "7b96ecc0e1be594e.3b6.ir",
+      "server_port": 8143,
+      "uuid": "11e7be3d-4d69-4bbd-9324-00284ee7d6ec",
+      "encryption": "mlkem768x25519plus.native.0rtt.feqTSOQ-_a2dCFJyI5dfP5ZCHbsMiHQKcN-4kCFBPWc",
+      "network": "tcp"
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | 🇳🇱 Netherlands",
+      "server": "55fd5cfcec2f9328.5k6.ir",
+      "server_port": 8113,
+      "uuid": "11e7be3d-4d69-4bbd-9324-00284ee7d6ec",
+      "encryption": "mlkem768x25519plus.native.0rtt.4y2CWWnK6chuaSlGByxCK6Ramot26H5vNLkmyFCQ_VI",
+      "network": "tcp"
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | 🇫🇷 France",
+      "server": "434c5f87d85d3167.1f6.ir",
+      "server_port": 8193,
+      "uuid": "11e7be3d-4d69-4bbd-9324-00284ee7d6ec",
+      "encryption": "mlkem768x25519plus.native.0rtt.e1Hds3F6-p26a02vbxJiHGALW23bMrMXgYNOnlcDDSQ",
+      "network": "tcp"
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | 🇬🇧 Britain",
+      "server": "2a97d849a4625b31.5l6.ir",
+      "server_port": 8123,
+      "uuid": "11e7be3d-4d69-4bbd-9324-00284ee7d6ec",
+      "encryption": "mlkem768x25519plus.native.0rtt.RJ87kEG3iQSn335tUGQfldvVb0-YU8lCnNsyJW-qHw0",
+      "network": "tcp"
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | 🇫🇮 Finland",
+      "server": "7382105c4ee73732.5z6.ir",
+      "server_port": 8133,
+      "uuid": "11e7be3d-4d69-4bbd-9324-00284ee7d6ec",
+      "encryption": "mlkem768x25519plus.native.0rtt.-5XxpOsCMhZUt34DTIS27-u56sR1op7YY7BH1KD6Yw4",
+      "network": "tcp"
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | 🇵🇱 Poland",
+      "server": "1639ba924a7c8094.4d6.ir",
+      "server_port": 8153,
+      "uuid": "11e7be3d-4d69-4bbd-9324-00284ee7d6ec",
+      "encryption": "mlkem768x25519plus.native.0rtt.6HNTptYg0gpzHynIHGWR2VzVASBUNPN9KoO34TrzsnQ",
+      "network": "tcp"
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | 🇨🇿 Czech",
+      "server": "f0f76954a85bc20e.7c6.ir",
+      "server_port": 8163,
+      "uuid": "11e7be3d-4d69-4bbd-9324-00284ee7d6ec",
+      "encryption": "mlkem768x25519plus.native.0rtt.7ySAjAbR7ycQNL6XgQ8VqAwaed2bddZJkJc7pUyU_BA",
+      "network": "tcp"
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | 🇮🇹 Italy",
+      "server": "fbebae72e196a2bf.1w6.ir",
+      "server_port": 8173,
+      "uuid": "11e7be3d-4d69-4bbd-9324-00284ee7d6ec",
+      "encryption": "mlkem768x25519plus.native.0rtt.f8GPCCsLOLVRMx6TcHlpv3ZGit5pCApJJ0BwlsF4jGY",
+      "network": "tcp"
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | 🇪🇸 Spain",
+      "server": "3d5566b68e5dc950.7j6.ir",
+      "server_port": 8183,
+      "uuid": "11e7be3d-4d69-4bbd-9324-00284ee7d6ec",
+      "encryption": "mlkem768x25519plus.native.0rtt.WdGGGVC3of-pbqaoUphKIJOwD3JH4oMIVJebHC6OhjU",
+      "network": "tcp"
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | 🇹🇷 Turkey",
+      "server": "a15e58340a1a0ab9.3f6.ir",
+      "server_port": 8173,
+      "uuid": "11e7be3d-4d69-4bbd-9324-00284ee7d6ec",
+      "encryption": "mlkem768x25519plus.native.0rtt.zToM51_kOvRHUZk2kehmgWvoiW0es2GYQbiure7jq18",
+      "network": "tcp"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "action": "sniff"
+      },
+      {
+        "protocol": "dns",
+        "action": "hijack-dns"
+      }
+    ],
+    "auto_detect_interface": true,
+    "final": "🎛️ حالت‌ها | 📢 کانال تلگرام @Singbox_vip"
+  }
+}
