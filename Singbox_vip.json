@@ -29,244 +29,167 @@
   ],
   "outbounds": [
     {
-      "type": "urltest",
-      "tag": "@Singbox_vip",
+      "type": "selector",
+      "tag": "🎛️ حالت‌ها | 📢 کانال تلگرام @Singbox_vip",
       "outbounds": [
-        "@Singbox_vip | ⛄︎ 39728_iliyakh01_4764",
-        "@Singbox_vip | 📊100.0 GB - ⏳30",
-        "@Singbox_vip | قبل از اتصال، کانفیگ را آپدیت کنید.✔︎",
-        "@Singbox_vip | 🇩🇪 𝓹𝓵𝓪𝓼 ♡",
-        "@Singbox_vip | 🇩🇪 𝓹𝓵𝓪𝓼 ♡ (2)",
-        "@Singbox_vip | 🇩🇪 𝓹𝓵𝓪𝓼 ♣",
-        "@Singbox_vip | 🇫🇷 𝓹𝓵𝓪𝓼 ♡",
-        "@Singbox_vip | 🇫🇷 𝓹𝓵𝓪𝓼 ♢",
-        "@Singbox_vip | 🇳🇱 𝓹𝓵𝓪𝓼 ♡",
-        "@Singbox_vip | 🇸🇪 𝓹𝓵𝓪𝓼 ♡",
-        "@Singbox_vip | 🇸🇪 𝓹𝓵𝓪𝓼 ♡ (2)",
-        "@Singbox_vip | 🇫🇮 𝓹𝓵𝓪𝓼 ♣"
+        "@Singbox_vip | کمترین پینگ",
+        "@Singbox_vip | 6513227532_3511 | 31 Days",
+        "@Singbox_vip | Germany",
+        "@Singbox_vip | America",
+        "@Singbox_vip | Netherlands",
+        "@Singbox_vip | France",
+        "@Singbox_vip | Britain",
+        "@Singbox_vip | Finland",
+        "@Singbox_vip | Poland",
+        "@Singbox_vip | Czech",
+        "@Singbox_vip | Italy",
+        "@Singbox_vip | Spain",
+        "@Singbox_vip | Turkey",
+        "direct"
+      ],
+      "default": "@Singbox_vip | کمترین پینگ",
+      "interrupt_exist_connections": true
+    },
+    {
+      "type": "urltest",
+      "tag": "@Singbox_vip | کمترین پینگ",
+      "outbounds": [
+        "@Singbox_vip | 6513227532_3511 | 31 Days",
+        "@Singbox_vip | Germany",
+        "@Singbox_vip | America",
+        "@Singbox_vip | Netherlands",
+        "@Singbox_vip | France",
+        "@Singbox_vip | Britain",
+        "@Singbox_vip | Finland",
+        "@Singbox_vip | Poland",
+        "@Singbox_vip | Czech",
+        "@Singbox_vip | Italy",
+        "@Singbox_vip | Spain",
+        "@Singbox_vip | Turkey"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
-      "tolerance": 0,
+      "tolerance": 50,
       "idle_timeout": "30m",
       "interrupt_exist_connections": true
     },
     {
+      "type": "vless",
+      "tag": "@Singbox_vip | 6513227532_3511 | 31 Days",
+      "server": "89137248ee976f9a.5c6.ir",
+      "server_port": 8103,
+      "uuid": "11e7be3d-4d69-4bbd-9324-00284ee7d6ec",
+      "encryption": "mlkem768x25519plus.native.0rtt.NGe5AU-lIAu2Tdh2Qu35429j820woztU17x1OdjjATU",
+      "network": "tcp"
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | Germany",
+      "server": "3e13fa63dde42914.5c6.ir",
+      "server_port": 8103,
+      "uuid": "11e7be3d-4d69-4bbd-9324-00284ee7d6ec",
+      "encryption": "mlkem768x25519plus.native.0rtt.NGe5AU-lIAu2Tdh2Qu35429j820woztU17x1OdjjATU",
+      "network": "tcp"
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | America",
+      "server": "d2c3a88f6c44705a.3b6.ir",
+      "server_port": 8143,
+      "uuid": "11e7be3d-4d69-4bbd-9324-00284ee7d6ec",
+      "encryption": "mlkem768x25519plus.native.0rtt.feqTSOQ-_a2dCFJyI5dfP5ZCHbsMiHQKcN-4kCFBPWc",
+      "network": "tcp"
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | Netherlands",
+      "server": "870ae71585ef6fd4.5k6.ir",
+      "server_port": 8113,
+      "uuid": "11e7be3d-4d69-4bbd-9324-00284ee7d6ec",
+      "encryption": "mlkem768x25519plus.native.0rtt.4y2CWWnK6chuaSlGByxCK6Ramot26H5vNLkmyFCQ_VI",
+      "network": "tcp"
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | France",
+      "server": "cfe47cf1055769d6.1f6.ir",
+      "server_port": 8193,
+      "uuid": "11e7be3d-4d69-4bbd-9324-00284ee7d6ec",
+      "encryption": "mlkem768x25519plus.native.0rtt.e1Hds3F6-p26a02vbxJiHGALW23bMrMXgYNOnlcDDSQ",
+      "network": "tcp"
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | Britain",
+      "server": "815d31ecab5abc1f.5l6.ir",
+      "server_port": 8123,
+      "uuid": "11e7be3d-4d69-4bbd-9324-00284ee7d6ec",
+      "encryption": "mlkem768x25519plus.native.0rtt.RJ87kEG3iQSn335tUGQfldvVb0-YU8lCnNsyJW-qHw0",
+      "network": "tcp"
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | Finland",
+      "server": "e2d9ab026212272f.5z6.ir",
+      "server_port": 8133,
+      "uuid": "11e7be3d-4d69-4bbd-9324-00284ee7d6ec",
+      "encryption": "mlkem768x25519plus.native.0rtt.-5XxpOsCMhZUt34DTIS27-u56sR1op7YY7BH1KD6Yw4",
+      "network": "tcp"
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | Poland",
+      "server": "cb3427bb00afd879.4d6.ir",
+      "server_port": 8153,
+      "uuid": "11e7be3d-4d69-4bbd-9324-00284ee7d6ec",
+      "encryption": "mlkem768x25519plus.native.0rtt.6HNTptYg0gpzHynIHGWR2VzVASBUNPN9KoO34TrzsnQ",
+      "network": "tcp"
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | Czech",
+      "server": "fbe6f3aeaca183be.7c6.ir",
+      "server_port": 8163,
+      "uuid": "11e7be3d-4d69-4bbd-9324-00284ee7d6ec",
+      "encryption": "mlkem768x25519plus.native.0rtt.7ySAjAbR7ycQNL6XgQ8VqAwaed2bddZJkJc7pUyU_BA",
+      "network": "tcp"
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | Italy",
+      "server": "02ceb1a49a712e63.1w6.ir",
+      "server_port": 8173,
+      "uuid": "11e7be3d-4d69-4bbd-9324-00284ee7d6ec",
+      "encryption": "mlkem768x25519plus.native.0rtt.f8GPCCsLOLVRMx6TcHlpv3ZGit5pCApJJ0BwlsF4jGY",
+      "network": "tcp"
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | Spain",
+      "server": "47453d0b4a618ede.7j6.ir",
+      "server_port": 8183,
+      "uuid": "11e7be3d-4d69-4bbd-9324-00284ee7d6ec",
+      "encryption": "mlkem768x25519plus.native.0rtt.WdGGGVC3of-pbqaoUphKIJOwD3JH4oMIVJebHC6OhjU",
+      "network": "tcp"
+    },
+    {
+      "type": "vless",
+      "tag": "@Singbox_vip | Turkey",
+      "server": "abc0fb016c7e43dc.3f6.ir",
+      "server_port": 8173,
+      "uuid": "11e7be3d-4d69-4bbd-9324-00284ee7d6ec",
+      "encryption": "mlkem768x25519plus.native.0rtt.zToM51_kOvRHUZk2kehmgWvoiW0es2GYQbiure7jq18",
+      "network": "tcp"
+    },
+    {
       "type": "direct",
       "tag": "direct"
-    },
-    {
-      "type": "selector",
-      "tag": "🎛️ حالت‌ها | 📢 کانال تلگرام @Singbox_vip",
-      "outbounds": [
-        "@Singbox_vip",
-        "direct"
-      ],
-      "default": "@Singbox_vip",
-      "interrupt_exist_connections": true
-    },
-    {
-      "type": "vless",
-      "tag": "@Singbox_vip | ⛄︎ 39728_iliyakh01_4764",
-      "server": "30days",
-      "server_port": 9999,
-      "uuid": "235ec45d-26e8-4375-b4fc-21d09038b3fc"
-    },
-    {
-      "type": "vless",
-      "tag": "@Singbox_vip | 📊100.0 GB - ⏳30",
-      "server": "1405-10-22",
-      "server_port": 9999,
-      "uuid": "235ec45d-26e8-4375-b4fc-21d09038b3fc"
-    },
-    {
-      "type": "vless",
-      "tag": "@Singbox_vip | قبل از اتصال، کانفیگ را آپدیت کنید.✔︎",
-      "server": "0.0.0.0",
-      "server_port": 9999,
-      "uuid": "235ec45d-26e8-4375-b4fc-21d09038b3fc"
-    },
-    {
-      "type": "vless",
-      "tag": "@Singbox_vip | 🇩🇪 𝓹𝓵𝓪𝓼 ♡",
-      "server": "grq1.sublinkplas.ir",
-      "server_port": 40806,
-      "uuid": "235ec45d-26e8-4375-b4fc-21d09038b3fc",
-      "tls": {
-        "enabled": true,
-        "server_name": "blackprotocols.space",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "2ziOpjr6zc1WQ3ERdrpKHd2VQDjp6nGF8rIa-p3s5wY",
-          "short_id": "1bd99700d2148084"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "@Singbox_vip | 🇩🇪 𝓹𝓵𝓪𝓼 ♡ (2)",
-      "server": "grq2.sublinkplas.ir",
-      "server_port": 64361,
-      "uuid": "235ec45d-26e8-4375-b4fc-21d09038b3fc",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "play.google.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "BY0QfaqwH2Kv1WUU584R7NHcm4Z1Praq5YuYGrJ1BkM",
-          "short_id": "3e5cba1bd6eb6221"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "@Singbox_vip | 🇩🇪 𝓹𝓵𝓪𝓼 ♣",
-      "server": "grq3.sublinkplas.ir",
-      "server_port": 12190,
-      "uuid": "235ec45d-26e8-4375-b4fc-21d09038b3fc",
-      "tls": {
-        "enabled": true,
-        "server_name": "delivery.mp.microsoft.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "33hVTwP-1rQYG0F92oXJ-o1zPo4Cc8n2Uml_i9tv6XM",
-          "short_id": "aa74a7a98e86f2ed"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "@Singbox_vip | 🇫🇷 𝓹𝓵𝓪𝓼 ♡",
-      "server": "frq1.sublinkplas.ir",
-      "server_port": 12190,
-      "uuid": "235ec45d-26e8-4375-b4fc-21d09038b3fc",
-      "tls": {
-        "enabled": true,
-        "server_name": "delivery.mp.microsoft.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "33hVTwP-1rQYG0F92oXJ-o1zPo4Cc8n2Uml_i9tv6XM",
-          "short_id": "8101b9ba16eb77c7"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "@Singbox_vip | 🇫🇷 𝓹𝓵𝓪𝓼 ♢",
-      "server": "frq2.sublinkplas.ir",
-      "server_port": 64361,
-      "uuid": "235ec45d-26e8-4375-b4fc-21d09038b3fc",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "play.google.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "BY0QfaqwH2Kv1WUU584R7NHcm4Z1Praq5YuYGrJ1BkM",
-          "short_id": "3e5cba1bd6eb6221"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "@Singbox_vip | 🇳🇱 𝓹𝓵𝓪𝓼 ♡",
-      "server": "nlq1.sublinkplas.ir",
-      "server_port": 12190,
-      "uuid": "235ec45d-26e8-4375-b4fc-21d09038b3fc",
-      "tls": {
-        "enabled": true,
-        "server_name": "delivery.mp.microsoft.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "33hVTwP-1rQYG0F92oXJ-o1zPo4Cc8n2Uml_i9tv6XM",
-          "short_id": "3e5cba1bd6eb6221"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "@Singbox_vip | 🇸🇪 𝓹𝓵𝓪𝓼 ♡",
-      "server": "seq2.sublinkplas.ir",
-      "server_port": 64361,
-      "uuid": "235ec45d-26e8-4375-b4fc-21d09038b3fc",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "play.google.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "BY0QfaqwH2Kv1WUU584R7NHcm4Z1Praq5YuYGrJ1BkM",
-          "short_id": "aa74a7a98e86f2ed"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "@Singbox_vip | 🇸🇪 𝓹𝓵𝓪𝓼 ♡ (2)",
-      "server": "seq1.sublinkplas.ir",
-      "server_port": 12190,
-      "uuid": "235ec45d-26e8-4375-b4fc-21d09038b3fc",
-      "tls": {
-        "enabled": true,
-        "server_name": "delivery.mp.microsoft.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "33hVTwP-1rQYG0F92oXJ-o1zPo4Cc8n2Uml_i9tv6XM",
-          "short_id": "8101b9ba16eb77c7"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "@Singbox_vip | 🇫🇮 𝓹𝓵𝓪𝓼 ♣",
-      "server": "fnq1.sublinkplas.ir",
-      "server_port": 53731,
-      "method": "chacha20-ietf-poly1305",
-      "password": "Os5rQyjfC72fHj4BZpAm8f_rdIdI_OGq"
     }
   ],
   "route": {
     "rules": [
       {
         "action": "sniff"
-      },
-      {
-        "action": "route",
-        "clash_mode": "📢 کانال تلگرام @Singbox_vip",
-        "outbound": "@Singbox_vip"
       },
       {
         "protocol": "dns",
