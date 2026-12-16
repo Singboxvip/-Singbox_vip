@@ -374,20 +374,6 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "VMess-24",
-      "server": "178.83.150.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "network": "tcp",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com"
-      }
-    },
-    {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
