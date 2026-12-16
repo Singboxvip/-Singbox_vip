@@ -46,7 +46,6 @@
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "alter_id": 0,
-      "network": "tcp",
       "tls": {
         "enabled": true,
         "server_name": "xmfhlpy.com"
@@ -84,7 +83,6 @@
       "uuid": "ba1116e2-8c2f-4e3d-8e50-c954360cf970",
       "security": "auto",
       "alter_id": 0,
-      "network": "ws",
       "transport": {
         "type": "ws",
         "path": "/truth",
@@ -142,7 +140,6 @@
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "alter_id": 0,
-      "network": "tcp",
       "tls": {
         "enabled": true,
         "server_name": "xmfhlpy.com"
@@ -156,7 +153,6 @@
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "alter_id": 0,
-      "network": "tcp",
       "tls": {
         "enabled": true,
         "server_name": "xmfhlpy.com"
@@ -262,7 +258,6 @@
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "alter_id": 0,
-      "network": "tcp",
       "tls": {
         "enabled": true,
         "server_name": "xmfhlpy.com"
@@ -276,7 +271,6 @@
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "alter_id": 0,
-      "network": "tcp",
       "tls": {
         "enabled": true,
         "server_name": "xmfhlpy.com"
@@ -290,7 +284,6 @@
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "alter_id": 0,
-      "network": "tcp",
       "tls": {
         "enabled": true,
         "server_name": "xmfhlpy.com"
@@ -304,7 +297,6 @@
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "alter_id": 0,
-      "network": "tcp",
       "tls": {
         "enabled": true,
         "server_name": "xmfhlpy.com"
@@ -318,7 +310,6 @@
       "uuid": "d6f852a4-7eee-4d79-bca6-824e52193ba1",
       "security": "auto",
       "alter_id": 0,
-      "network": "ws",
       "transport": {
         "type": "ws",
         "path": "/",
@@ -335,7 +326,6 @@
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "alter_id": 0,
-      "network": "tcp",
       "tls": {
         "enabled": true,
         "server_name": "xmfhlpy.com"
@@ -370,7 +360,6 @@
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "alter_id": 0,
-      "network": "tcp",
       "tls": {
         "enabled": true,
         "server_name": "xmfhlpy.com"
