@@ -32,9 +32,7 @@
       "mtu": 1400,
       "auto_route": true,
       "strict_route": true,
-      "stack": "mixed",
-      "sniff": true,
-      "sniff_override_destination": true
+      "stack": "mixed"
     }
   ],
   "outbounds": [
@@ -441,6 +439,10 @@
     "auto_detect_interface": true,
     "final": "proxy",
     "rules": [
+      {
+        "inbound": "tun-in",
+        "action": "sniff"
+      },
       {
         "protocol": "dns",
         "action": "hijack-dns"
