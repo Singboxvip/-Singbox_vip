@@ -19,7 +19,14 @@
       }
     ],
     "final": "dns-remote",
-    "strategy": "prefer_ipv4"
+    "strategy": "prefer_ipv4",
+    "rules": [
+      {
+        "action": "route",
+        "clash_mode": "کانال تلگرام ✨Singbox_vip@",
+        "server": "dns-remote"
+      }
+    ]
   },
   "inbounds": [
     {
@@ -365,7 +372,7 @@
     },
     {
       "type": "urltest",
-      "tag": "auto",
+      "tag": "Singbox_vip@✨",
       "outbounds": [
         "VMess-01",
         "SS-02",
@@ -399,7 +406,7 @@
       "type": "selector",
       "tag": "proxy",
       "outbounds": [
-        "auto",
+        "Singbox_vip@✨",
         "VMess-01",
         "SS-02",
         "SS-03",
@@ -424,7 +431,7 @@
         "VLESS-22",
         "VMess-23"
       ],
-      "default": "auto"
+      "default": "Singbox_vip@✨"
     },
     {
       "type": "direct",
@@ -437,7 +444,7 @@
   ],
   "route": {
     "auto_detect_interface": true,
-    "final": "proxy",
+    "final": "Singbox_vip@✨",
     "rules": [
       {
         "inbound": "tun-in",
@@ -446,6 +453,11 @@
       {
         "protocol": "dns",
         "action": "hijack-dns"
+      },
+      {
+        "action": "route",
+        "clash_mode": "کانال تلگرام ✨Singbox_vip@",
+        "outbound": "Singbox_vip@✨"
       }
     ]
   }
